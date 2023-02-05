@@ -1,0 +1,23 @@
+# Python cache dirs
+__pycache__/
+*.py[cod]
+
+# Local env helpers
+.env/
+.envrc
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Editor cruft
+.idea/
+.vscode/
+
+# Keep the instructions file tracked, so mention it explicitly
+AGENTS.md
+
+# Misc
+*.log
+temp/
