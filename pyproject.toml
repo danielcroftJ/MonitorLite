@@ -1,0 +1,13 @@
+[project]
+name = "horizon-scout"
+version = "0.1.0"
+description = "A small solo toolkit for boiling down on-chain hints into bite-sized prompts."
+authors = [ { name = "Solo Explorer", email = "xymhotfqs2170@outlook.com" } ]
+requires-python = ">=3.11"
+
+[project.urls]
+Repository = "https://github.com/danielcroftJ/MonitorLite"
+
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
