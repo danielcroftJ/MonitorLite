@@ -34,3 +34,7 @@ TODO: stub out a monthly recap note and share it with just one buddy to stay acc
 - Build a simple parser that ingests CSVs from the block explorers I follow.
 - Add a scheduler that emails me a weekly prompt digest.
 - Keep a live changelog and small tests so the project feels like the solo builds I admire.
+
+## Supporting Assets
+- `docs/usage.md` walks through running the CLI and the weekly digest helper.
+- `scripts/weekly_digest.py` can write a short markdown recap into `notes/weekly_digest.md` so the lab notebook stays in sync.
